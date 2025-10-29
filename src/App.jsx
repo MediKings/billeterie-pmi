@@ -1,10 +1,19 @@
-import './App.css'
+import { Routes, Route, Navigate, BrowserRouter } from 'react-router-dom';
 import Home from './pages/Home';
+import Register from './pages/Register';
+import Login from './pages/Login';
 
-function App() {
+const App = () => {
   return (
-    <Home />
+    <BrowserRouter>
+      <Routes>
+        <Route path='*' element={<Navigate to='/' />} />
+        <Route path='/' index element={<Home />} />
+        <Route path='/signup' element={<Register />} />
+        <Route path='/signin' element={<Login />} />
+      </Routes>
+    </BrowserRouter>
   );
-}
+};
 
-export default App
+export default App;

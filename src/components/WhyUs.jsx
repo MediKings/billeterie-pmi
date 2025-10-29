@@ -1,10 +1,12 @@
+import { Link } from "react-router-dom"
+
 const WhyUs = () => {
   return (
-    <div className="border border-[#30D5C0] mx-24 my-14 rounded-lg">
+    <div className="border border-[#30D5C0] mx-2 md:mx-24 my-14 rounded-lg">
       <div className="border border-[#30D5C0] my-24 mx-3 rounded-lg">
           <h3 className='text-[#ce7a0c] text-center p-3' style={{fontSize: '1.7rem'}}>Pourquoi choisir notre système ?</h3>
           <p className="text-center">Une expérience de reservation moderne, sécurisé et intuitive</p>
-          <div className='grid grid-cols-3 gap-6 p-8 mt-6'>
+          <div className='grid grid-cols-1 lg:grid-cols-3 gap-6 p-8 mt-6'>
             <div className="flex flex-col items-center rounded-lg p-5 border border-[transparent] hover:border-[#555]" style={{boxShadow:'0px 0px 10px 1px #aaa'}}>
               <span className="bg-[#ce7a0c] px-4 py-3 text-white rounded-lg">O</span>
               <div className="card-body text-center p-2">
@@ -80,8 +82,8 @@ const WhyUs = () => {
         <h3 className='text-[#ce7a0c] text-center p-3' style={{fontSize: '1.7rem'}}>Prêt à réserver vos billets ?</h3>
         <p className="text-center">Réjoignez des milliers d'utilisateurs qui font confiance à notre plateforme</p>
         <div className='flex justify-center gap-4 my-10'>
-          <span className='bg-[#ce7a0c] px-5 py-2 text-white rounded-lg cursor-pointer'>Se connecter</span>
-          <span className='border border-[#ce7a0c] px-5 py-2 text-[#ce7a0c] hover:text-white hover:bg-[#ce7a0c] rounded-lg cursor-pointer'>Créer un compte</span>
+          <Link to={'/signin'}><span className='bg-[#ce7a0c] px-5 py-2 text-white rounded-lg cursor-pointer'>Se connecter</span></Link>
+          <Link to={'/signup'}><span className='border border-[#ce7a0c] px-5 py-2 text-[#ce7a0c] hover:text-white hover:bg-[#ce7a0c] rounded-lg cursor-pointer'>Créer un compte</span></Link>
         </div>
       </div>
     </div>
